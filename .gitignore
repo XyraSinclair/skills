@@ -1,0 +1,20 @@
+.DS_Store
+*.log
+tmp/
+.tmp/
+
+# Private planning, local inventories, and publication prep.
+.private/
+.planning/
+private/
+planning/
+notes/
+scratch/
+catalog/
+docs/private/
+docs/roadmap*.md
+candidate-skills*.yml
+provenance-template*.yml
+local-inventory*
+inventory*.tsv
+*.local.*
